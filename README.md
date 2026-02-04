@@ -1,6 +1,4 @@
-Copyright (C) 2016 - The CyanogenMod Project
-
-Copyright (C) 2017-2018 - The LineageOS Project
+Copyright (C) 2024-2026 The Infinity-X Project
 
 Device configuration for Xiaomi Mi 5
 ==============

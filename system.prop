@@ -1,0 +1,6 @@
+#Infinity Flags
+ro.product.marketname=Xiaomi Mi 5
+ro.infinity.soc=	Qualcomm Snapdragon 820
+ro.infinity.battery=3000 mAh
+ro.infinity.display=1080 x 1920, 60 Hz
+ro.infinity.camera=16MP
